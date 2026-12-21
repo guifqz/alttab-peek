@@ -1,0 +1,39 @@
+# AltTabPeek
+
+Alt+Tab para Windows com prévia ao vivo da janela selecionada, no estilo do KDE: enquanto você segura o Alt,
+a janela escolhida aparece no tamanho e no lugar dela e o resto da tela escurece. Soltou o Alt, troca.
+
+Aqui ficam só as versões publicadas. O código-fonte é privado.
+
+## Instalar
+
+1. Baixe o [alttabpeek.exe](https://github.com/guifqz/alttab-peek/releases/latest/download/alttabpeek.exe).
+2. Abra e responda **Sim** à pergunta de instalar. O Windows pede permissão de administrador.
+
+Ele vai para `C:\Program Files\AltTabPeek`, abre sozinho quando você entra no Windows e fica no ícone perto do
+relógio. Abre como administrador porque, sem isso, o Windows não deixa um programa comum pegar o Alt+Tab quando
+a janela em foco é de administrador (Gerenciador de Tarefas, instaladores), e aí aparecia o Alt+Tab do Windows.
+
+Respondendo **Não**, ele roda só até você fechar, sem instalar nada.
+
+## Usar
+
+- Alt+Tab abre a faixa com as janelas. Tab e Shift+Tab andam, as setas também, e um clique escolhe.
+- Soltar o Alt troca para a janela selecionada. Esc cancela.
+- Um toque rápido em Alt+Tab troca direto, sem mostrar a faixa, como no Windows.
+- No ícone da bandeja, botão direito: versão, "Iniciar com o Windows", "Procurar atualização" e "Sair".
+
+## Atualização
+
+Ele procura versão nova 1 minuto depois de abrir e depois a cada 6 horas. Quando acha, baixa, confere a
+assinatura digital e só então troca o arquivo e reabre. Se a assinatura não bater, a versão é descartada.
+
+## Desinstalar
+
+Configurações > Aplicativos > Aplicativos instalados > AltTabPeek > Desinstalar. O Alt+Tab volta a ser o do
+Windows.
+
+## Limites
+
+- Jogo em tela cheia exclusiva não mostra prévia. Em janela sem borda, mostra.
+- Precisa de Windows 10 ou 11, 64 bits.
