@@ -20,7 +20,7 @@ Respondendo **Não**, ele roda só até você fechar, sem instalar nada.
 
 - Alt+Tab abre a faixa com as janelas. Tab e Shift+Tab andam, as setas também, e um clique escolhe.
 - Soltar o Alt troca para a janela selecionada. Esc cancela.
-- O X ao lado do título fecha a janela sem sair do Alt+Tab.
+- O X vermelho no canto da miniatura fecha a janela sem sair do Alt+Tab.
 - Um toque rápido em Alt+Tab troca direto, sem mostrar a faixa, como no Windows.
 - No ícone da bandeja, botão direito: versão, "Iniciar com o Windows", "Procurar atualização" e "Sair".
 
