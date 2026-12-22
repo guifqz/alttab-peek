@@ -1,7 +1,7 @@
 # AltTabPeek
 
 Alt+Tab para Windows com prévia ao vivo da janela selecionada, no estilo do KDE: enquanto você segura o Alt,
-a janela escolhida aparece no tamanho e no lugar dela e o resto da tela escurece. Soltou o Alt, troca.
+a janela escolhida aparece no tamanho e no lugar dela. Soltou o Alt, troca.
 
 Aqui ficam só as versões publicadas. O código-fonte é privado.
 
@@ -10,8 +10,8 @@ Aqui ficam só as versões publicadas. O código-fonte é privado.
 1. Baixe o [alttabpeek.exe](https://github.com/guifqz/alttab-peek/releases/latest/download/alttabpeek.exe).
 2. Abra e responda **Sim** à pergunta de instalar. O Windows pede permissão de administrador.
 
-Ele vai para `C:\Program Files\AltTabPeek`, abre sozinho quando você entra no Windows e fica no ícone perto do
-relógio. Abre como administrador porque, sem isso, o Windows não deixa um programa comum pegar o Alt+Tab quando
+Ele vai para `C:\Program Files\AltTabPeek`, abre sozinho quando você entra no Windows e não ocupa lugar na
+barra de tarefas. Abre como administrador porque, sem isso, o Windows não deixa um programa comum pegar o Alt+Tab quando
 a janela em foco é de administrador (Gerenciador de Tarefas, instaladores), e aí aparecia o Alt+Tab do Windows.
 
 Respondendo **Não**, ele roda só até você fechar, sem instalar nada.
@@ -19,10 +19,11 @@ Respondendo **Não**, ele roda só até você fechar, sem instalar nada.
 ## Usar
 
 - Alt+Tab abre a faixa com as janelas. Tab e Shift+Tab andam, as setas também, e um clique escolhe.
+- Passar o mouse numa miniatura já mostra a prévia dela, sem clicar.
 - Soltar o Alt troca para a janela selecionada. Esc cancela.
-- O X vermelho no canto da miniatura fecha a janela sem sair do Alt+Tab.
+- O X no canto da miniatura fecha a janela sem sair do Alt+Tab.
 - Um toque rápido em Alt+Tab troca direto, sem mostrar a faixa, como no Windows.
-- No ícone da bandeja, botão direito: versão, "Iniciar com o Windows", "Procurar atualização" e "Sair".
+- Para ver o menu, aperte Win+R, digite `alttabpeek` e dê Enter: versão, "Iniciar com o Windows", "Procurar atualização" e "Sair".
 
 ## Atualização
 
