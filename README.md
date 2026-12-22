@@ -22,6 +22,9 @@ Respondendo **Não**, ele roda só até você fechar, sem instalar nada.
 - Passar o mouse numa miniatura já mostra a prévia dela, sem clicar.
 - Soltar o Alt troca para a janela selecionada. Esc cancela.
 - O X no canto da miniatura fecha a janela sem sair do Alt+Tab. Clicar com o scroll na miniatura faz o mesmo.
+- Fechou uma janela sem querer, por onde for? Abra o Alt+Tab e, com o Alt segurado, aperte Ctrl+Shift+T: o programa abre
+  de novo. Repetir reabre o anterior. O que não
+  estava salvo não volta.
 - Um toque rápido em Alt+Tab troca direto, sem mostrar a faixa, como no Windows.
 - Para ver o menu, aperte Win+R, digite `alttabpeek` e dê Enter: versão, "Iniciar com o Windows", "Procurar atualização" e "Sair".
 
